@@ -1,9 +1,9 @@
 ## Bem-vindo(a) ao perfil do Duarte 😁
-  <b>Software Developer | JavaScript Full Stack</b>
+  <b>Software Developer | TypeScript Full Stack</b>
 
 ## 🧑‍💻 Sobre Mim 
 
- Meu foco principal está na criação de soluções eficientes utilizando **JavaScript** e o ecossistema **Full Stack**. 
+ Meu foco principal está na criação de soluções eficientes utilizando **TypeScript** e o ecossistema **Full Stack**. 
 
 Acredito que dominar os fundamentos é a chave para construir softwares robustos. Por isso, sigo aprofundando meus conhecimentos em:
 
